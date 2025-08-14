@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Task 1
+        let firstName=prompt("Enter your firstname.")
+        let lastName=prompt("Enter your lastname.")
+        function fullName(a,b){
+            alert(`Your fullname is ${a} ${b}.`)
+        }
+        fullName(firstName,lastName);
+
+        //task 2
+        let mobile=prompt("Enter the name of your favourite mobile.")
+        alert("THE NAME OF YOUR FAVOURITE MOBILE:\n   "+mobile+"\nLENGTH OF THE STRING:\n   "+mobile.length)
+
+        //Task 3
+        let words="Pakistani"
+        let index=words.indexOf("n")
+        alert("String:\n" + words + "\nIndex of letter 'n':\n" + index)
+
+        //task 4
+        let word="Hello World"
+        let indexOf=word.lastIndexOf("l")
+        alert("String:\n"+word+"\nLast index of letter 'l'\n"+indexOf)
+
+        //Task 5
+        let text="Pakistani"
+        let charAtIndex3=text.charAt(3)
+        alert("Word= Pakistani\nThe character at index 3 is "+charAtIndex3)
+
+        //Task 6
+        let city="Hyderabad"
+        let replacedCity=city.replace("Hyder","Islam")
+        alert("City:\nHyderabad\nReplaced City:\n"+replacedCity)
+
+        //task 7
+        let sentence="Ali & Sami are best friends.They play football and cricket together."
+        let replace=sentence.replace("&","and")
+        alert("Sentence:\n"+sentence+"\nReplaced Sentence\n"+replace)
+
+        //Task 8
+        let string="472"
+        let type="String"
+        let number=472
+        let noType="Number"
+        alert("String:"+string+"\nType:"+type+"\nNumber:"+number+"\nType:"+noType)
+        
+        //Task 9
+        let original="peanuts" 
+        let change=original.toUpperCase()
+        alert("original Word:\n  "+original+"\nuppercase:\n  "+change)
+
+        //Task 10
+        let num=35.36
+        let numStr=num.toString()
+        let final=numStr.replace(".","")
+        alert("Number= "+num+"\nReplace= "+final)
+
+        //tASK 11
+      let ask = prompt("Enter your name");
+if (ask === "1234567890") {
+    alert("Invalid! Numbers can't be used");
+} else if (/[^a-zA-Z]/.test(ask)) {  // Checks for any non-alphabet character
+    alert("Invalid Approach.");
+} else {
+    alert("Name Approved.");
+}
+
+        //Task 12
+        //Task 14 done previously
+        //Task 15
+        let password=prompt("Enter your Password")
+        if(password.length< 6){
+            alert("Password must be six characters long")
+        }
+        else if(password.charAt(0) >= '0' && password.charAt(0) <= '9'){
+            alert("Password should not start with a number")
+        }
+        else if (!/[a-zA-Z]/.test(password) || !/[0-9]/.test(password)) {
+        alert("Password must contain both alphabets and numbers.");
+        }
+        else {
+        alert("Name Approved.");
+        }
+        
+        //Task 16
+        //cant understand
+       
+    
+    
+
+        //Task 17
+        let country="Pakistan"
+        let lastIndex=country.charAt(7)
+        alert("String:\n  "+country+"\nCharacter at last index:\n  "+lastIndex)
+
+
+        
+
+
+
+    </script>
+</body>
+</html>
